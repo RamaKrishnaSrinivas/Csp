@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Literacy Assistant Portal</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background:#f5f7fa;
+    font-family:Arial, sans-serif;
+}
+
+.hero{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:45px;
+    font-weight:bold;
+}
+
+.section{
+    padding:50px 20px;
+}
+
+.card-custom{
+    border:none;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card-custom:hover{
+    transform:translateY(-5px);
+}
+
+footer{
+    background:#003366;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.result{
+    font-weight:bold;
+    margin-top:10px;
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- HERO -->
+
+<div class="hero">
+    <h1>🛡 Digital Literacy Assistant Portal</h1>
+    <p>Helping Users Identify Genuine and Fake Websites</p>
+</div>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+
+<a class="navbar-brand" href="#">
+Digital Literacy
+</a>
+
+<button class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#home">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#verify">Verify</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#tips">Safety Tips</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#learning">Learning</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#scams">Scams</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+</nav>
+
+<!-- HOME -->
+
+<section id="home" class="section">
+
+<div class="container">
+
+<h2 class="text-center mb-4">
+📌 Problem Statement
+</h2>
+
+<div class="card card-custom p-4">
+
+<p>
+In today's digital world people receive website links through
+SMS, WhatsApp, Email and Social Media.
+Many users cannot identify whether websites are genuine or fake.
+
+Cyber criminals create fraudulent websites that steal
+passwords, OTPs and bank details.
+</p>
+
+</div>
+
+<br>
+
+<h2 class="text-center mb-4">
+🎯 Objectives
+</h2>
+
+<div class="card card-custom p-4">
+
+<ul>
+<li>Identify fake websites</li>
+<li>Improve cyber awareness</li>
+<li>Promote safe internet usage</li>
+<li>Provide digital literacy guidance</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- WEBSITE VERIFICATION -->
+
+<section id="verify" class="section">
+
+<div class="container">
+
+<h2 class="text-center">
+🔍 Website Verification Tool
+</h2>
+
+<input
+type="text"
+id="url"
+class="form-control mt-4"
+placeholder="https://example.com">
+
+<button
+class="btn btn-primary mt-3"
+onclick="verifyWebsite()">
+
+Verify Website
+
+</button>
+
+<div id="result" class="result"></div>
+
+</div>
+
+</section>
+
+<!-- PASSWORD CHECKER -->
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="text-center">
+🔐 Password Strength Checker
+</h2>
+
+<input
+type="password"
+id="password"
+class="form-control mt-4"
+placeholder="Enter Password">
+
+<button
+class="btn btn-success mt-3"
+onclick="checkPassword()">
+
+Check Password
+
+</button>
+
+<div id="passwordResult"
+class="result"></div>
+
+</div>
+
+</section>
+
+<!-- CYBER TIPS -->
+
+<section id="tips" class="section">
+
+<div class="container">
+
+<h2 class="text-center mb-4">
+🛡 Cyber Safety Tips
+</h2>
+
+<div class="row">
+
+<div class="col-md-3">
+<div class="card card-custom p-3">
+Never Share OTP
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card card-custom p-3">
+Use Strong Passwords
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card card-custom p-3">
+Enable 2FA
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card card-custom p-3">
+Avoid Unknown Links
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- LEARNING -->
+
+<section id="learning" class="section">
+
+<div class="container">
+
+<h2 class="text-center mb-4">
+📚 Learning Materials
+</h2>
+
+<div class="card card-custom p-4">
+
+<h4>What is Phishing?</h4>
+
+<p>
+Phishing is a cyber attack where criminals create fake
+emails, messages, or websites to steal personal information.
+</p>
+
+<hr>
+
+<h4>Strong Passwords</h4>
+
+<p>
+Use uppercase letters, lowercase letters,
+numbers and special characters.
+</p>
+
+<hr>
+
+<h4>Safe Browsing</h4>
+
+<p>
+Always verify website URLs before entering sensitive information.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SCAMS -->
+
+<section id="scams" class="section">
+
+<div class="container">
+
+<h2 class="text-center mb-4">
+⚠ Common Online Scams
+</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<div class="card card-custom p-3 mb-3">
+<h5>Lottery Scam</h5>
+<p>You won ₹25 lakh! Click here now.</p>
+</div>
+
+<div class="card card-custom p-3 mb-3">
+<h5>Bank OTP Scam</h5>
+<p>Fraudsters ask OTP pretending to be bank staff.</p>
+</div>
+
+</div>
+
+<div class="col-md-6">
+
+<div class="card card-custom p-3 mb-3">
+<h5>UPI Scam</h5>
+<p>Payment request instead of payment received.</p>
+</div>
+
+<div class="card card-custom p-3 mb-3">
+<h5>Job Scam</h5>
+<p>Fake jobs asking registration fees.</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CHATBOT -->
+
+<section class="section">
+
+<div class="container">
+
+<h2 class="text-center">
+🤖 Cyber Safety Assistant
+</h2>
+
+<input
+type="text"
+id="question"
+class="form-control mt-4"
+placeholder="Ask a question">
+
+<button
+class="btn btn-warning mt-3"
+onclick="askBot()">
+
+Ask
+
+</button>
+
+<div id="botAnswer"
+class="result"></div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="section">
+
+<div class="container">
+
+<h2 class="text-center">
+📞 Contact Us
+</h2>
+
+<input
+type="text"
+class="form-control mt-3"
+placeholder="Name">
+
+<input
+type="email"
+class="form-control mt-3"
+placeholder="Email">
+
+<textarea
+class="form-control mt-3"
+rows="4"
+placeholder="Message"></textarea>
+
+<button
+class="btn btn-primary mt-3">
+
+Submit
+
+</button>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h5>
+Digital Literacy Assistant Portal © 2026
+</h5>
+
+<p>
+Community Service Project
+</p>
+
+</footer>
+
+<script>
+
+function verifyWebsite(){
+
+let url =
+document.getElementById("url").value;
+
+let result =
+document.getElementById("result");
+
+if(!url.startsWith("https://")){
+
+result.style.color="red";
+
+result.innerHTML =
+"⚠ Website is not using HTTPS.";
+
+return;
+
+}
+
+let suspicious =
+["gift","winner","bonus","otp"];
+
+for(let word of suspicious){
+
+if(url.toLowerCase().includes(word)){
+
+result.style.color="red";
+
+result.innerHTML =
+"⚠ Suspicious Website Detected.";
+
+return;
+
+}
+
+}
+
+result.style.color="green";
+
+result.innerHTML =
+"✅ No major warning signs found.";
+
+}
+
+function checkPassword(){
+
+let pass =
+document.getElementById("password").value;
+
+let score = 0;
+
+if(pass.length >= 8)
+score++;
+
+if(/[A-Z]/.test(pass))
+score++;
+
+if(/[0-9]/.test(pass))
+score++;
+
+if(/[^A-Za-z0-9]/.test(pass))
+score++;
+
+let text;
+
+if(score <= 1)
+text = "Weak Password";
+
+else if(score <= 3)
+text = "Medium Password";
+
+else
+text = "Strong Password";
+
+document.getElementById("passwordResult")
+.innerHTML = text;
+
+}
+
+function askBot(){
+
+let q =
+document.getElementById("question")
+.value.toLowerCase();
+
+let answer = "";
+
+if(q.includes("otp")){
+
+answer =
+"Never share OTP with anyone.";
+
+}
+
+else if(q.includes("password")){
+
+answer =
+"Use strong passwords with symbols and numbers.";
+
+}
+
+else if(q.includes("phishing")){
+
+answer =
+"Phishing is a fake attempt to steal information.";
+
+}
+
+else{
+
+answer =
+"Stay alert and avoid suspicious links.";
+
+}
+
+document.getElementById("botAnswer")
+.innerHTML = answer;
+
+}
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>    font-weight:bold;
+}
+.warning{
+    color:red;
+    font-weight:bold;
+}
+</style>
+""", unsafe_allow_html=True)
+
+# -------------------------
+# Sidebar
+# -------------------------
+st.sidebar.title("🛡️ Digital Literacy")
+menu = st.sidebar.radio(
+    "Navigation",
+    [
+        "Home",
+        "Website Verification",
+        "Cyber Safety Tips",
+        "Learning Materials",
+        "Scam Awareness",
+        "Contact"
+    ]
+)
+
+# -------------------------
+# Home
+# -------------------------
+if menu == "Home":
+
+    st.markdown('<div class="title">Digital Literacy Assistant Portal</div>',
+                unsafe_allow_html=True)
+
+    st.markdown(
+        '<div class="subtitle">Helping users identify genuine and fake websites</div>',
+        unsafe_allow_html=True
+    )
+
+    st.write("")
+
+    col1, col2, col3 = st.columns(3)
+
+    with col1:
+        st.info("🔍 Verify Websites")
+
+    with col2:
+        st.success("🛡️ Learn Cyber Safety")
+
+    with col2:
+        pass
+
+    with col3:
+        st.warning("⚠️ Avoid Online Scams")
+
+    st.markdown("---")
+
+    st.header("📌 Problem Statement")
+
+    st.write("""
+In today's digital world, people receive website links through SMS,
+WhatsApp, email, and social media for banking, healthcare, education,
+shopping, and government services.
+
+Many users cannot identify whether these websites are genuine or fake.
+Cyber criminals create fraudulent websites and links that look similar
+to original ones to steal personal information, passwords, OTPs, and
+bank details.
+""")
+
+    st.header("🎯 Objectives")
+
+    st.markdown("""
+- Help users identify real and fake websites.
+- Create awareness about cyber frauds.
+- Educate users about safe internet usage.
+- Provide digital literacy guidance.
+""")
+
+# -------------------------
+# Website Verification
+# -------------------------
+elif menu == "Website Verification":
+
+    st.title("🔍 Website Verification Tool")
+
+    url = st.text_input("Enter Website URL")
+
+    def verify_url(link):
+
+        suspicious_keywords = [
+            "login-free",
+            "gift",
+            "winner",
+            "verify-account",
+            "secure-payment",
+            "bonus",
+            "otp-update"
+        ]
+
+        trusted_domains = [
+            "google.com",
+            "amazon.in",
+            "amazon.com",
+            "microsoft.com",
+            "apple.com",
+            "gov.in",
+            "onlinesbi.sbi",
+            "icicibank.com",
+            "hdfcbank.com"
+        ]
+
+        if not link:
+            return None
+
+        if not re.match(r"^https://", link):
+            return "warning", "Website is not using HTTPS."
+
+        for domain in trusted_domains:
+            if domain in link:
+                return "safe", "Trusted Website Detected."
+
+        for word in suspicious_keywords:
+            if word in link.lower():
+                return "warning", "Suspicious URL Detected."
+
+        return "safe", "No major warning signs found."
+
+    if st.button("Verify Website"):
+
+        result = verify_url(url)
+
+        if result:
+
+            status, message = result
+
+            if status == "safe":
+                st.success(message)
+            else:
+                st.error(message)
+
+# -------------------------
+# Cyber Safety Tips
+# -------------------------
+elif menu == "Cyber Safety Tips":
+
+    st.title("🛡️ Cyber Safety Tips")
+
+    tips = [
+        "Never share OTPs with anyone.",
+        "Use strong passwords.",
+        "Enable Two-Factor Authentication.",
+        "Avoid clicking unknown links.",
+        "Check HTTPS before entering personal details.",
+        "Keep software updated.",
+        "Do not download files from unknown sources.",
+        "Verify website URLs carefully."
+    ]
+
+    for tip in tips:
+        st.markdown(f"""
+        <div class="card">
+        ✅ {tip}
+        </div>
+        """, unsafe_allow_html=True)
+
+# -------------------------
+# Learning Materials
+# -------------------------
+elif menu == "Learning Materials":
+
+    st.title("📚 Digital Literacy Learning Materials")
+
+    st.subheader("1. What is Phishing?")
+
+    st.write("""
+Phishing is a cyber attack where attackers create fake emails,
+messages, or websites to steal personal information.
+""")
+
+    st.subheader("2. Strong Passwords")
+
+    st.write("""
+A strong password should:
+- Be at least 12 characters.
+- Include uppercase and lowercase letters.
+- Include numbers and symbols.
+- Avoid personal information.
+""")
+
+    st.subheader("3. Safe Browsing")
+
+    st.write("""
+- Visit trusted websites only.
+- Check website certificates.
+- Avoid suspicious popups.
+- Never save passwords on public devices.
+""")
+
+    st.subheader("4. Online Banking Safety")
+
+    st.write("""
+- Use official banking apps.
+- Never share OTPs.
+- Log out after transactions.
+- Monitor account activity regularly.
+""")
+
+# -------------------------
+# Scam Awareness
+# -------------------------
+elif menu == "Scam Awareness":
+
+    st.title("⚠️ Common Online Scams")
+
+    scams = {
+        "Lottery Scam":
+        "You won a prize! Click here to claim money.",
+
+        "Bank OTP Scam":
+        "Fraudsters ask for OTP pretending to be bank staff.",
+
+        "Fake Shopping Websites":
+        "Offer huge discounts to steal money and information.",
+
+        "Job Scam":
+        "Fake companies ask for registration fees.",
+
+        "UPI Scam":
+        "Fraudsters send payment requests instead of payments."
+    }
+
+    for title, desc in scams.items():
+
+        st.markdown(f"""
+        <div class="card">
+        <h4>{title}</h4>
+        <p>{desc}</p>
+        </div>
+        """, unsafe_allow_html=True)
+
+# -------------------------
+# Contact
+# -------------------------
+elif menu == "Contact":
+
+    st.title("📞 Contact Us")
+
+    name = st.text_input("Name")
+    email = st.text_input("Email")
+    message = st.text_area("Message")
+
+    if st.button("Submit"):
+
+        if name and email and message:
+            st.success("Thank you! Your message has been submitted.")
+        else:
+            st.error("Please fill all fields.")
+
+    st.markdown("---")
+
+    st.write("📧 Email: support@digitalliteracy.com")
+    st.write("📱 Phone: +91 9876543210")
+    st.write("🌐 Website: www.digitalliteracy.com")
